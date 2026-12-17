@@ -1,16 +1,15 @@
-## Hello chuds, chuddettes and chudlets!
-My name is Sathlin
-<!--
-**Sathlin/Sathlin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  
+# Introduction
+♡ Hello there, chuds, chuddettes, and chudlets! ♡
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[ About Me ](#about-me) ♡ [ Fandoms ](#fandoms) ♡ [Baking](#baking) [ Characters ](#characters)
+
+<div align="center">
+
+# About Me!
+Hi there, if you've made it this far you want to know me, and I'm more than happy to introduce myself!  
+I am usually quite reserved and struggle talking to new people so if you want to talk to me please reach out first, and I'll respond.
+I'm also a very amateur baker, often using recipes as I'm still getting familiar with the art, however everything I've made has turned out swimmingly.
