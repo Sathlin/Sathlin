@@ -25,7 +25,9 @@ I'm also a very amateur baker, often using recipes as I'm still getting familiar
 
 <a name="characters"></a>
 # Characters!
-[TBD]
+## Esther 
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/3d1b20e8-0c96-4b8e-9b77-7f5c756d2db4" />
+
 
 <div align="center">
 
